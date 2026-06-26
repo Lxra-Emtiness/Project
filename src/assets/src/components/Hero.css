@@ -1,0 +1,137 @@
+.hero {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 80px;
+
+    background: linear-gradient(135deg,
+            #fff5f5,
+            #ffe0e0);
+
+    min-height: 80vh;
+
+}
+
+.hero-left {
+
+    width: 50%;
+
+}
+
+.hero-left h1 {
+
+    font-size: 55px;
+
+    color: #b30000;
+
+    margin-bottom: 20px;
+
+}
+
+.hero-left h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+    color: #d62828;
+
+}
+
+.hero-left p {
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+
+    color: #555;
+
+}
+
+.hero-left button {
+
+    padding: 16px 40px;
+
+    font-size: 18px;
+
+    border: none;
+
+    background: #d62828;
+
+    color: white;
+
+    border-radius: 40px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.hero-left button:hover {
+
+    background: #9d0208;
+
+    transform: scale(1.05);
+
+}
+
+.hero-right {
+
+    width: 45%;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.hero-right img {
+
+    width: 100%;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+
+}
+
+@media(max-width:900px) {
+
+    .hero {
+
+        flex-direction: column;
+
+        padding: 30px;
+
+    }
+
+    .hero-left {
+
+        width: 100%;
+
+        text-align: center;
+
+        margin-bottom: 30px;
+
+    }
+
+    .hero-right {
+
+        width: 100%;
+
+    }
+
+    .hero-left h1 {
+
+        font-size: 38px;
+
+    }
+
+}
